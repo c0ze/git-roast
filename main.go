@@ -45,7 +45,7 @@ func main() {
 	defer client.Close()
 
 	// Use Flash for speed and free tier
-	model := client.GenerativeModel("gemini-1.5-flash")
+	model := client.GenerativeModel("gemini-2.5-flash")
 
 	// 4. The Cynical System Prompt
 	// We set the "Persona" here.
@@ -74,3 +74,5 @@ func main() {
 	}
 	fmt.Println("\n\n🔥 Roast Complete.")
 }
+
+some stupid stuff

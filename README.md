@@ -25,4 +25,4 @@ go install github.com/c0ze/git-roast@latest
 
 ## How it Works
 
-It reads the diff from stdin, sends it to the Gemini 1.5 Flash model with a "cynical senior engineer" persona, and prints the critique to stdout.
+It reads the diff from stdin, sends it to the Gemini 2.5 Flash model with a "cynical senior engineer" persona, and prints the critique to stdout.
