@@ -4,6 +4,8 @@ go 1.25.4
 
 require (
 	github.com/google/generative-ai-go v0.20.1
+	github.com/joho/godotenv v1.5.1
+	github.com/sashabaranov/go-openai v1.41.2
 	google.golang.org/api v0.256.0
 )
 
